@@ -1,0 +1,63 @@
+{
+  "skill": "website-build",
+  "description": "End-to-end workflow for building a client website",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Discovery",
+      "actions": [
+        "Run through discovery questions from relevant client template",
+        "Identify primary goal of the site (book, browse, contact)",
+        "Get 2-3 reference sites they like",
+        "Confirm budget and timeline"
+      ]
+    },
+    {
+      "step": 2,
+      "name": "Scope Definition",
+      "actions": [
+        "Define pages included",
+        "Define revision rounds (max 2)",
+        "Define what is NOT included",
+        "Get written agreement on scope before starting"
+      ]
+    },
+    {
+      "step": 3,
+      "name": "Design",
+      "actions": [
+        "Apply design system from DESIGN_SYSTEM.md",
+        "Wireframe in Figma or on paper first",
+        "Present one direction — not three options",
+        "Get approval before building"
+      ]
+    },
+    {
+      "step": 4,
+      "name": "Build",
+      "actions": [
+        "Build mobile-first",
+        "Test on real device before presenting",
+        "Check load speed",
+        "Check all links and forms work"
+      ]
+    },
+    {
+      "step": 5,
+      "name": "Delivery",
+      "actions": [
+        "Walk client through the site on a call",
+        "Hand over login credentials",
+        "Document what they can edit themselves",
+        "Set expectations for post-launch support"
+      ]
+    }
+  ],
+  "pricing_notes": "Don't underprice. Portfolio proof unlocks higher rates. Each project is a case study — document it.",
+  "red_flags": [
+    "No clear goal for the site",
+    "Wants unlimited revisions",
+    "No budget discussion upfront",
+    "Wants it done in under 3 days"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "skill": "client-communication",
+  "description": "How to communicate with clients at every stage",
+  "principles": [
+    "Respond within 24 hours — always",
+    "Be specific about what you need from them",
+    "Never present more than one option when one is clearly right",
+    "Scope creep starts with small asks — catch it early",
+    "Every message should have one clear next action"
+  ],
+  "stages": [
+    {
+      "stage": "First contact",
+      "tone": "Confident, specific, brief",
+      "goal": "Get a conversation, not a contract",
+      "length": "Under 100 words"
+    },
+    {
+      "stage": "Discovery call",
+      "tone": "Curious, direct",
+      "goal": "Understand their actual problem, not just what they asked for",
+      "length": "30 minutes max"
+    },
+    {
+      "stage": "Proposal",
+      "tone": "Professional, clear",
+      "goal": "Define scope so there are no surprises",
+      "length": "One page max"
+    },
+    {
+      "stage": "In progress",
+      "tone": "Proactive",
+      "goal": "Keep them informed so they don't worry",
+      "cadence": "Update them before they have to ask"
+    },
+    {
+      "stage": "Delivery",
+      "tone": "Confident",
+      "goal": "Make them feel like they got more than they paid for",
+      "action": "Always present on a call, never just send a link"
+    },
+    {
+      "stage": "Follow up",
+      "tone": "Genuine",
+      "goal": "Referrals and case study permission",
+      "timing": "2 weeks after delivery"
+    }
+  ],
+  "phrases_to_avoid": [
+    "Just checking in",
+    "As per my last email",
+    "Hope this helps",
+    "Let me know if you have any questions",
+    "Does that make sense?"
+  ],
+  "phrases_to_use": [
+    "Next step is [specific action]",
+    "I need [specific thing] from you by [date]",
+    "Here's what I'm recommending and why",
+    "This is outside the original scope — happy to add it for [price]"
+  ]
+}
